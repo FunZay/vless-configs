@@ -5,6 +5,9 @@ on:
     - cron: '*/30 * * * *'   # каждые 30 минут
   workflow_dispatch:          # возможность ручного запуска
 
+permissions:
+  contents: write
+  
 jobs:
   parse:
     runs-on: ubuntu-latest
