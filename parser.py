@@ -7,28 +7,25 @@ import requests
 # Эмодзи флага Евросоюза + LTE
 NEW_REMARK = "🇪🇺 LTE"
 
-# Ключи, которые могут обозначать "remaks" в разных форматах подписок
-REMARK_KEYS = {"remarks", "name", "tag", "ps"}
+# Меняем ТОЛЬКО поле "remarks"
+REMARK_KEYS = {"remarks"}
 
 
 def decode_if_base64(text: str) -> str:
     """Пытается декодировать строку из Base64. Если не получается — возвращает исходную."""
     try:
-        # Убираем возможные пробелы/переносы
         cleaned = re.sub(r"\s+", "", text)
-        # Base64-строка должна быть кратна 4
         if len(cleaned) % 4 != 0:
             cleaned += "=" * (4 - len(cleaned) % 4)
         decoded = base64.b64decode(cleaned).decode("utf-8")
-        # Если после декодирования получился валидный JSON — возвращаем его
-        json.loads(decoded)
+        json.loads(decoded)  # проверяем, что это валидный JSON
         return decoded
     except Exception:
         return text
 
 
 def replace_remarks(obj, new_remark: str):
-    """Рекурсивно обходит JSON и заменяет значения в ключах remarks/name/tag/ps."""
+    """Рекурсивно обходит JSON и заменяет значение ТОЛЬКО в ключе 'remarks'."""
     if isinstance(obj, dict):
         for key, value in obj.items():
             if key.lower() in REMARK_KEYS and isinstance(value, str):
@@ -50,7 +47,6 @@ def process_subscription(url: str, index: int):
         return
 
     content = resp.text.strip()
-    # Если ответ похож на Base64 — пробуем декодировать
     content = decode_if_base64(content)
 
     try:
@@ -61,9 +57,7 @@ def process_subscription(url: str, index: int):
 
     replace_remarks(data, NEW_REMARK)
 
-    # Сохраняем результат
     os.makedirs("output", exist_ok=True)
-    # Имя файла: subscription_1.json, subscription_2.json и т.д.
     filename = f"output/subscription_{index}.json"
     with open(filename, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
