@@ -21,16 +21,23 @@ def decode_if_base64(text: str) -> str:
         return text
 
 
-def rename_remarks(data, new_remark: str) -> bool:
+def replace_remarks(obj, new_remark: str) -> int:
     """
-    Меняет ТОЛЬКО корневое поле 'remarks'.
-    Ничего другого (tag, name, ps, meta и т.д.) не трогает.
-    Возвращает True, если поле было изменено.
+    Рекурсивно обходит ВСЁ дерево JSON и заменяет значение
+    ТОЛЬКО в ключе 'remarks'. Возвращает количество замен.
     """
-    if isinstance(data, dict) and "remarks" in data and isinstance(data["remarks"], str):
-        data["remarks"] = new_remark
-        return True
-    return False
+    count = 0
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            if key == "remarks" and isinstance(value, str):
+                obj[key] = new_remark
+                count += 1
+            else:
+                count += replace_remarks(value, new_remark)
+    elif isinstance(obj, list):
+        for item in obj:
+            count += replace_remarks(item, new_remark)
+    return count
 
 
 def process_subscription(url: str, index: int):
@@ -51,9 +58,11 @@ def process_subscription(url: str, index: int):
         print(f"[{index}] Не удалось распарсить JSON из {url}")
         return
 
-    changed = rename_remarks(data, NEW_REMARK)
-    if not changed:
-        print(f"[{index}] В {url} нет поля 'remarks' на верхнем уровне — файл сохранён без изменений")
+    count = replace_remarks(data, NEW_REMARK)
+    print(f"[{index}] Заменено 'remarks': {count}")
+
+    if count == 0:
+        print(f"[{index}] В {url} не найдено ни одного поля 'remarks'")
 
     os.makedirs("output", exist_ok=True)
     filename = f"output/subscription_{index}.json"
