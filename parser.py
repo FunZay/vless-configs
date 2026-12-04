@@ -4,11 +4,8 @@ import os
 import re
 import requests
 
-# Эмодзи флага Евросоюза + LTE
+# Новое значение для remarks
 NEW_REMARK = "🇪🇺 LTE"
-
-# Меняем ТОЛЬКО поле "remarks"
-REMARK_KEYS = {"remarks"}
 
 
 def decode_if_base64(text: str) -> str:
@@ -24,17 +21,16 @@ def decode_if_base64(text: str) -> str:
         return text
 
 
-def replace_remarks(obj, new_remark: str):
-    """Рекурсивно обходит JSON и заменяет значение ТОЛЬКО в ключе 'remarks'."""
-    if isinstance(obj, dict):
-        for key, value in obj.items():
-            if key.lower() in REMARK_KEYS and isinstance(value, str):
-                obj[key] = new_remark
-            else:
-                replace_remarks(value, new_remark)
-    elif isinstance(obj, list):
-        for item in obj:
-            replace_remarks(item, new_remark)
+def rename_remarks(data, new_remark: str) -> bool:
+    """
+    Меняет ТОЛЬКО корневое поле 'remarks'.
+    Ничего другого (tag, name, ps, meta и т.д.) не трогает.
+    Возвращает True, если поле было изменено.
+    """
+    if isinstance(data, dict) and "remarks" in data and isinstance(data["remarks"], str):
+        data["remarks"] = new_remark
+        return True
+    return False
 
 
 def process_subscription(url: str, index: int):
@@ -55,7 +51,9 @@ def process_subscription(url: str, index: int):
         print(f"[{index}] Не удалось распарсить JSON из {url}")
         return
 
-    replace_remarks(data, NEW_REMARK)
+    changed = rename_remarks(data, NEW_REMARK)
+    if not changed:
+        print(f"[{index}] В {url} нет поля 'remarks' на верхнем уровне — файл сохранён без изменений")
 
     os.makedirs("output", exist_ok=True)
     filename = f"output/subscription_{index}.json"
