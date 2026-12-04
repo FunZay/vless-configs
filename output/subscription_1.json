@@ -616,7 +616,7 @@
         "bs-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -894,7 +894,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -1172,7 +1172,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -1450,7 +1450,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -1728,7 +1728,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -2012,7 +2012,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -2305,7 +2305,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -2582,7 +2582,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -2860,7 +2860,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -3137,7 +3137,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -3414,7 +3414,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -3691,7 +3691,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -3968,7 +3968,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -7111,7 +7111,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -10064,7 +10064,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок"
+    "remarks": "🇪🇺 LTE"
   },
   {
     "dns": {
@@ -12862,7 +12862,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -15532,7 +15532,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -17880,7 +17880,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -20246,7 +20246,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -22882,7 +22882,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок"
+    "remarks": "🇪🇺 LTE"
   },
   {
     "dns": {
@@ -25515,7 +25515,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок"
+    "remarks": "🇪🇺 LTE"
   },
   {
     "dns": {
@@ -27860,7 +27860,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок"
+    "remarks": "🇪🇺 LTE"
   },
   {
     "dns": {
@@ -30265,7 +30265,7 @@
       ],
       "enableConcurrency": true
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -32591,7 +32591,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок"
+    "remarks": "🇪🇺 LTE"
   },
   {
     "dns": {
@@ -35260,7 +35260,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -37932,7 +37932,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -40604,7 +40604,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -43276,7 +43276,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -45948,7 +45948,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -48620,7 +48620,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -51232,7 +51232,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -53904,7 +53904,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -56576,7 +56576,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -59248,7 +59248,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -61920,7 +61920,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -64592,7 +64592,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -67264,7 +67264,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -69936,7 +69936,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -72608,7 +72608,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -75280,7 +75280,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -77952,7 +77952,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -80624,7 +80624,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -83296,7 +83296,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -85968,7 +85968,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -88640,7 +88640,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -91312,7 +91312,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -93984,7 +93984,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -96656,7 +96656,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
@@ -99326,7 +99326,7 @@
         "fdc-first-"
       ]
     },
-    "remarks": "Nox VPN | Обход Блокировок",
+    "remarks": "🇪🇺 LTE",
     "meta": {
       "serverDescription": "LTE"
     }
